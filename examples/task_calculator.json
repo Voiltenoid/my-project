@@ -1,0 +1,5 @@
+{
+  "task": "Click the Calculator buttons: Seven, Plus, Eight, Equals",
+  "window": "Calculator",
+  "refs": ["e74", "e76", "e55", "e57"]
+}

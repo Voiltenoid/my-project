@@ -1,0 +1,4 @@
+uiautomation
+pyautogui
+comtypes
+Pillow
