@@ -1,0 +1,18 @@
+[project]
+name = "deskpilot"
+version = "0.1.0"
+description = "AI agent combining desktop virtual cursors and browser control"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright",
+    "uiautomation",
+    "pyautogui",
+    "Pillow",
+]
+
+[project.scripts]
+deskpilot = "deskpilot.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
